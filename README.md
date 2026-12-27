@@ -1,35 +1,25 @@
-👋 Hi, I'm Mohamed Ali Meftah
+<div align="center">
 
-🚀 Backend Engineer with 3+ years of experience building scalable, high-performance systems using Node.js, TypeScript, and NestJS.
-💡 Passionate about microservices, event-driven systems, and cloud infrastructure — with a strong focus on sustainable technology and energy transition solutions.
+<img src="./assets/header.svg" width="100%" alt="Mohamed Ali Meftah, Senior Software Engineer in Germany">
 
-📈 GitHub Stats
+<a href="https://linkedin.com/in/mohamedalimeftah"><img src="./assets/link-linkedin.svg" width="32%" alt="LinkedIn"></a>
+<a href="https://v0-muhammedalimeftah.vercel.app/"><img src="./assets/link-portfolio.svg" width="32%" alt="Portfolio"></a>
+<a href="mailto:muhammed.ali.meftah@gmail.com"><img src="./assets/link-email.svg" width="32%" alt="Email"></a>
 
-![GitHub_Stats](https://github-readme-stats.vercel.app/api?username=DalyMeftah&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866&text_color=FFFFFF)
+<img src="./assets/pipeline.svg" width="100%" alt="Event pipeline: API, PostgreSQL with a transactional outbox, Temporal workflow and an idempotent consumer">
 
-🏆 Achievements
+<img src="./assets/impact.svg" width="100%" alt="1M+ users on a supermarket app, 60% faster product search, 75% less manual release effort, 4th of 800+ teams at SalamHack 2025">
 
-Top 10 Finalist – SalamHack 2025 (4th place out of 800+ teams).
+<a href="https://github.com/TermsOfWhat/Madarik"><img src="./assets/project-madarik.svg" width="49%" alt="Madarik: AI learning roadmaps, hackathon project"></a>
+<a href="https://takiacademy.com/"><img src="./assets/project-takiacademy.svg" width="49%" alt="TakiAcademy: search and recommendations for 400,000+ learners"></a>
 
-Proven ability to deliver enterprise-quality solutions under intense deadlines.
+<img src="./assets/project-monoprix.svg" width="49%" alt="Monoprix Tunisie: backend work on a supermarket app with 1M+ users">
+<img src="./assets/project-catalogue.svg" width="49%" alt="Appliance catalogue: freelance web app, mobile app, admin panel and backend">
 
-![hakathon_cetif](https://github.com/user-attachments/assets/247380c7-f062-4919-978b-a8edb3017769)
-🌱 Interests
+<img src="./assets/stack.svg" width="100%" alt="Tools: TypeScript, Java, Node.js, NestJS, Express, Spring Boot, GraphQL, tRPC, PostgreSQL, MongoDB, Elasticsearch, Angular, Flutter, Docker, Jenkins, GitHub Actions, AWS S3, Prometheus, Claude Code, Codex, MCP">
 
-I’m always learning and exploring more about:
+</div>
 
-🖥️ Operating Systems
+**Languages:** English (fluent), German (B1), French (native), Arabic (native)
 
-🌐 Networking
-
-🗄️ Databases & Query Optimization
-
-☁️ Cloud & Distributed Systems
-
-⚡ Sustainable Technology
-
-📫 Get in Touch
-
-LinkedIn: linkedin.com/in/dalymeftah
-
-Email: muhammed.ali.meftah@gmail.com
+**Learning now:** machine learning, deep learning and fine-tuning small models
